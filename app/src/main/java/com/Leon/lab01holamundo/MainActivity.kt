@@ -36,21 +36,23 @@ class MainActivity : ComponentActivity() {
 
 @Composable
 fun Greeting(name: String, modifier: Modifier = Modifier) {
-    Text(
-        text = "Hola, soy $name!",
-        fontSize = 24.sp
-    )
-    Text(
-        text = "Curso: Programacion en moviles"
-    )
-    Button(onClick = {/* No hace nada pot ahora*/}) {
-        Text(text = "Presioname")
+    Column(modifier = modifier) {
+        Text(
+            text = "Hola, soy $name!",
+            fontSize = 24.sp
+        )
+        Text(
+            text = "Curso: Programacion en moviles"
+        )
+        Button(onClick = {/* No hace nada pot ahora*/ }) {
+            Text(text = "Presioname")
+        }
     }
-}
-@Preview(showBackground = true)
-@Composable
-fun GreetingPreview() {
-    Lab01HolamundoTheme {
-        Greeting("Renzo")
+    @Preview(showBackground = true)
+    @Composable
+    fun GreetingPreview() {
+        Lab01HolamundoTheme {
+            Greeting("Renzo")
+        }
     }
 }
