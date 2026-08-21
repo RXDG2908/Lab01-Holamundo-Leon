@@ -13,6 +13,9 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.sp
 import com.Leon.lab01holamundo.ui.theme.Lab01HolamundoTheme
+import androidx.compose.foundation.layout.Column
+import androidx.compose.material3.Button
+import androidx.compose.material3.Text
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -35,13 +38,15 @@ class MainActivity : ComponentActivity() {
 fun Greeting(name: String, modifier: Modifier = Modifier) {
     Text(
         text = "Hola, soy $name!",
-        fontSize = 24.sp)
+        fontSize = 24.sp
+    )
     Text(
         text = "Curso: Programacion en moviles"
     )
-
+    Button(onClick = {/* No hace nada pot ahora*/}) {
+        Text(text = "Presioname")
+    }
 }
-
 @Preview(showBackground = true)
 @Composable
 fun GreetingPreview() {
